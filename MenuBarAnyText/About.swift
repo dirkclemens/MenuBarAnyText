@@ -7,7 +7,6 @@ extension AboutConfiguration {
         tagline: "A small menu bar app that shows any text next to the time.",
         links: [
             .sourceCode(URL(string: "https://github.com/dirkclemens/MenuBarAnyText")!),
-            .website(URL(string: "https://www.adcore.de/public/MenuBarAnyText/landing.html")!),
             .feedback(URL(string: "https://github.com/dirkclemens/MenuBarAnyText/issues")!)
         ],
         license: "PolyForm Noncommercial 1.0.0",

@@ -13,14 +13,24 @@ A minimal simple showcase macOS menu bar app that displays a custom text label a
 
 ## Requirements
 
-- macOS 13 Ventura or later
-- Xcode 15 or later
+- macOS 26.2 or later
+- Xcode 26 or later (to build it yourself)
+
+## Download
+
+A ready-to-run build is available on the [Releases](https://github.com/dirkclemens/MenuBarAnyText/releases/latest) page as `MenuBarAnyText.dmg` (ad-hoc signed, universal: Apple Silicon and Intel). Since it isn't notarized by Apple, macOS blocks it on first launch. Remove the quarantine flag before opening:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/MenuBarAnyText.app
+```
+
+Alternatively, right-click the app in Finder and choose "Open".
 
 ## Build & Run
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/yourusername/MenuBarAnyText.git
+   git clone https://github.com/dirkclemens/MenuBarAnyText.git
    ```
 2. Open `MenuBarAnyText.xcodeproj` in Xcode.
 3. Select your target (Mac) and hit **Run** (`⌘R`).
