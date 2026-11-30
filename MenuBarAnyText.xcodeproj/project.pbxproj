@@ -25,6 +25,9 @@
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
+			files = (
+				88528183F26504AF55534F5A /* AboutKit in Frameworks */,
+			);
 		};
 /* End PBXFrameworksBuildPhase section */
 
@@ -69,6 +72,9 @@
 			productName = MenuBarAnyText;
 			productReference = 437B90832F49D4000075F46E /* MenuBarAnyText.app */;
 			productType = "com.apple.product-type.application";
+			packageProductDependencies = (
+				2121D8F27AB193DF77882A46 /* AboutKit */,
+			);
 		};
 /* End PBXNativeTarget section */
 
@@ -100,6 +106,9 @@
 			projectRoot = "";
 			targets = (
 				437B90822F49D4000075F46E /* MenuBarAnyText */,
+			);
+			packageReferences = (
+				3E0D3E7D91454E262B4C1B37 /* XCRemoteSwiftPackageReference "AboutKit" */,
 			);
 		};
 /* End PBXProject section */
@@ -333,6 +342,29 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2121D8F27AB193DF77882A46 /* AboutKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3E0D3E7D91454E262B4C1B37 /* XCRemoteSwiftPackageReference "AboutKit" */;
+			productName = AboutKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3E0D3E7D91454E262B4C1B37 /* XCRemoteSwiftPackageReference "AboutKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/dirkclemens/AboutKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin PBXBuildFile section */
+		88528183F26504AF55534F5A /* AboutKit in Frameworks */ = {isa = PBXBuildFile; productRef = 2121D8F27AB193DF77882A46 /* AboutKit */; };
+/* End PBXBuildFile section */
 	};
 	rootObject = 437B907B2F49D4000075F46E /* Project object */;
 }
